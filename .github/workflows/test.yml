@@ -13,7 +13,9 @@ concurrency:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # Playwright 1.59 does not support the ubuntu-26.04 image that
+    # ubuntu-latest currently resolves to. Pin a supported LTS.
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v6
 
