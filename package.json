@@ -53,7 +53,7 @@
   },
   "dependencies": {
     "@lit/localize": "^0.12.2",
-    "@omicronenergy/oscd-editor-sld": "^1.0.0",
+    "@omicronenergy/oscd-editor-sld": "^1.1.0",
     "@omicronenergy/oscd-ui": "^0.1.1",
     "@open-wc/scoped-elements": "^3.0.10",
     "@openscd/oscd-api": "^0.1.6",
